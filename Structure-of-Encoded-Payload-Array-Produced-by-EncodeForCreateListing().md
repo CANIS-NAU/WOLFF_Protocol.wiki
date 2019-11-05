@@ -18,7 +18,7 @@ In addition to the above information, the payload array will also have an Applic
 
 |Payload Array Index|Content at the Index|
 |:---:|:---|
-| **index 0:**| Application_ID (8 bits, 2^8 = 256 Unique Application_ID)|
+| **index 0:**| Application_ID \n (8 bits, 2^8 = 256 Unique Application_ID)|
 | **index 1:**| Service_ID (8 bits, 2^8 = 256 Unique Service_ID)
 | **index 2:**| Title code (8-bit code indicating the Title phrase from a pre-defined list of Title phrases (defined at https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy_service_mapping.h) )
 | **index 3:**| Description code (8-bit code indicating the Description phrase from a pre-defined list of Description phrases (defined at https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy_service_mapping.h) )
