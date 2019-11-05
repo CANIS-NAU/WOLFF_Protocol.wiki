@@ -1,5 +1,5 @@
-# Brief Function Description:
-This function will take the appropriate parameter values for making the Etsy create_listing function call (documented here: https://github.com/CANIS-NAU/WOLFF_API_Plugins/wiki/Service-Mappings) and encode & place those encoded parameter values in the payload array (which is an array of bytes of length 13). To decode the encoded contents of the payload, a program must know about the placing of encoded parameter values in the payload array.
+# Brief Description:
+The EncodeForCreateListing() function will take the appropriate parameter values for making the Etsy create_listing function call (documented here: https://github.com/CANIS-NAU/WOLFF_API_Plugins/wiki/Service-Mappings) and encode & place those encoded parameter values in the payload array (which is an array of bytes of length 13) for sending over the LoRa channel to the Gateway. To decode the encoded contents of the payload, a program must know about the placement of encoded parameter values in the payload array.
 
 # Placement of Encoded Parameter Values in the Payload Array for Etsy create_listing Function Call:
 
@@ -26,7 +26,7 @@ In addition to the above information, the payload array will also have an Applic
 | **index 5:**| Price: Part B (8-bits representing the integral portion of the price)
 | **index 6:**| Price: Part A (8 bits; Bits 0,1,2,3 = fractional portion of the price; Bits 4,5,6,7 = integral portion of the price.)
 | **index 7:**| Contains codes for Who_Made, When_Made, and is_Supply (8-bits; Bit 0: value of is_Supply (1 = true, 0 = false);  Bits 1-3: Code indicating the When_Made phrase from a list of pre-defined phrases;  Bits 4-7: Code indicating the Who_Made phrase from a list of pre-defined phrases). The codes and phrases are defined here:https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy_service_mapping.h
-| **index 8 - index 12:**| Shipping template id (type: unsigned long integer).
+| **index 8 - index 12:**| Shipping template id. An 11-digit integral number. Possibly unique to each user.
  
 # How to decode the encoded message:
 
