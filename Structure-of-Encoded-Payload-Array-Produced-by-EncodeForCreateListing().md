@@ -19,14 +19,14 @@ In addition to the above information, the payload array will also have an Applic
 |Payload Array Index|Content at the Index|
 |:---:|:---|
 | **index 0:**| Application_ID <br> (8 bits, 2^8 = 256 Unique Application_ID)|
-| **index 1:**| Service_ID (8 bits, 2^8 = 256 Unique Service_ID)
-| **index 2:**| Title code (8-bit code indicating the Title phrase from a pre-defined list of Title phrases (defined at https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy_service_mapping.h) )
-| **index 3:**| Description code (8-bit code indicating the Description phrase from a pre-defined list of Description phrases (defined at https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy_service_mapping.h) )
-| **index 4:**| Quantity (8 bits (Bits 0-7), Possible range of values:[0,255])
-| **index 5:**| Price: Part B (8-bits representing the integral portion of the price)
-| **index 6:**| Price: Part A (8 bits; Bits 0,1,2,3 = fractional portion of the price; Bits 4,5,6,7 = integral portion of the price.)
-| **index 7:**| Contains codes for Who_Made, When_Made, and is_Supply (8-bits; Bit 0: value of is_Supply (1 = true, 0 = false);  Bits 1-3: Code indicating the When_Made phrase from a list of pre-defined phrases;  Bits 4-7: Code indicating the Who_Made phrase from a list of pre-defined phrases). The codes and phrases are defined here:https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy_service_mapping.h
-| **index 8 - index 12:**| Shipping template id. An 11-digit integral number. Possibly unique to each user.
+| **index 1:**| Service_ID <br> (8 bits, 2^8 = 256 Unique Service_ID)
+| **index 2:**| Title code. <br> 8-bit code indicating the 'Title' phrase from a pre-defined list of 'Title' phrases. <br> (defined at https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy_service_mapping.h).
+| **index 3:**| Description code <br> 8-bit code indicating the 'Description' phrase from a pre-defined list of 'Description' phrases. <br> (defined at https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy_service_mapping.h)
+| **index 4:**| Quantity. <br> 8 bits (Bits 0-7) with possible range of values [0,255]
+| **index 5:**| Price: Part B <br> 8-bits representing the integral portion of the price.
+| **index 6:**| Price: Part A <br> 8 bits (Bits 0-7) <br> Bits 0,1,2,3 = fractional portion of the price; <br> Bits 4,5,6,7 = integral portion of the price.
+| **index 7:**| Contains codes for Who_Made, When_Made, and is_Supply <br> 8-bits (Bits 0-7).  <br> Bit 0 : value of is_Supply (1 = true, 0 = false) <br> Bits 1-3: Code indicating the When_Made phrase from a list of pre-defined phrases <br>  Bits 4-7: Code indicating the Who_Made phrase from a list of pre-defined phrases. <br> The codes and phrases are defined here:https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy_service_mapping.h
+| **index 8 - index 12:**| Shipping template id. <br> An 11-digit integral number. <br> Possibly unique to each user.
  
 # How to decode the encoded message:
 
