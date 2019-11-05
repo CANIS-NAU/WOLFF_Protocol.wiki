@@ -14,7 +14,7 @@ Following parameters are needed for making a create_listing function call from a
 * Shipping_Template
 * is_supply
 
-In addition to the above information, the payload array will also have an Application_ID (indicating the payload is for which application, defined here: https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/ApplicationMapping.h) and Service_ID (indicating the service of the application (i.e: create_listing of Etsy) which should receive the payload content, defined here: https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy_service_mapping.h). The encoding scheme is implemented in the EncodeForCreateListing() function at https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy.h which places the encoded values inside the payload array in the following manner:
+In addition to the above information, the payload array will also have an Application_ID (indicating the payload is for which application, defined here: https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/ApplicationMapping.h) and Service_ID (indicating the service of the application (i.e: create_listing of Etsy) which should receive the payload content, defined here: https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy_service_mapping.h). The encoding scheme is implemented in the **EncodeForCreateListing()** function at https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy.h which places the encoded values inside the payload array in the following manner:
 
 |Payload Array Index|Content at the Index|
 |:---:|:---|
