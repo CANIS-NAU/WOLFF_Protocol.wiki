@@ -24,8 +24,8 @@ In addition to the above information, the payload array will also have an Applic
 | **index 3:**| **Description** <br> 8-bit code indicating the 'Description' phrase from a pre-defined list of 'Description' phrases. <br> (defined at https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy_service_mapping.h)
 | **index 4:**| **Quantity** <br> 8 bits (Bits 0-7) with possible range of values [0,255].
 | **index 5:**| **Price: Part B** <br> 8-bits representing the integral portion of the price.
-| **index 6:**| **Price: Part A** <br> 8 bits (Bits 0-7). <br> **Bits 0,1,2,3: **Fractional portion of the price. <br> **Bits 4,5,6,7: **Integral portion of the price.
-| **index 7:**| Codes for **Who_Made**, **When_Made**, and **is_Supply**. <br> 8-bits (Bits 0-7).  <br> **Bit 0 : ** Value of is_Supply (1 = true, 0 = false). <br> **Bits 1,2,3: ** Code indicating the When_Made phrase from a list of pre-defined phrases. <br>  **Bits 4,5,6,7: ** Code indicating the Who_Made phrase from a list of pre-defined phrases. <br> The codes and phrases are defined here:https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy_service_mapping.h
+| **index 6:**| **Price: Part A** <br> 8 bits (Bits 0-7). <br> **Bits 0,1,2,3:** Fractional portion of the price. <br> **Bits 4,5,6,7:** Integral portion of the price.
+| **index 7:**| Codes for **Who_Made**, **When_Made**, and **is_Supply**. <br> 8-bits (Bits 0-7).  <br> **Bit 0:** Value of is_Supply (1 = true, 0 = false). <br> **Bits 1,2,3:**  Code indicating the When_Made phrase from a list of pre-defined phrases. <br>  **Bits 4,5,6,7: ** Code indicating the Who_Made phrase from a list of pre-defined phrases. <br> The codes and phrases are defined here:https://github.com/CANIS-NAU/WOLFF_Protocol/blob/master/etsy_service_mapping.h
 | **index 8 - index 12:**| Shipping template id. <br> An 11-digit integral number. <br> Possibly unique to each user.
  
 # How to decode the encoded message:
